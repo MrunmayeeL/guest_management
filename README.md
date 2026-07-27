@@ -4,7 +4,7 @@ A real-time, end-to-end guest management and automated event check-in/checkout w
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Guest Registration & Management**: Add, view, and delete event guests.
 - **QR Code Generation**: Instantly generates unique QR codes for guest check-in.
@@ -15,7 +15,7 @@ A real-time, end-to-end guest management and automated event check-in/checkout w
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend**: React (Create React App), Context API, CSS (Modern styling system), Socket.io-client.
 - **Backend**: Node.js, Express, Socket.io, Mongoose (MongoDB).
@@ -23,7 +23,7 @@ A real-time, end-to-end guest management and automated event check-in/checkout w
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 event_checking/
@@ -45,7 +45,7 @@ event_checking/
 
 ---
 
-## ⚙️ Configuration & Setup
+##  Configuration & Setup
 
 ### Prerequisites
 
@@ -93,7 +93,7 @@ event_checking/
 
 ---
 
-## 🏃 Running the Application
+##  Running the Application
 
 ### 1. Start the Backend Server
 From the root directory:
@@ -113,6 +113,6 @@ The application will open automatically at [http://localhost:3000](http://localh
 
 ---
 
-## 🛡️ License
+## License
 
 This project is licensed under the ISC License.
