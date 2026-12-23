@@ -115,4 +115,4 @@ The application will open automatically at [http://localhost:3000](http://localh
 
 ## License
 
-This project is licensed under the ISC License.
+This project is licensed under the MIT License.
